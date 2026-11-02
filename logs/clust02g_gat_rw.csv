@@ -1,0 +1,4 @@
+embedding,geometry,mcs,clusters,noise_frac,largest_share,median_size,cohesion,cohesion_random
+gat_rw_undirected_idemb,cosine,5,659,0.741,0.007,8.0,0.2086,0.0002
+gat_rw_undirected_idemb,cosine,10,283,0.722,0.028,17.0,0.2887,0.0004
+gat_rw_undirected_idemb,cosine,25,98,0.706,0.028,50.5,0.3855,0.0014

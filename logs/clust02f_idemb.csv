@@ -1,0 +1,4 @@
+embedding,geometry,mcs,clusters,noise_frac,largest_share,median_size,cohesion,cohesion_random
+graphsage_rw_undirected_idemb,cosine,5,523,0.816,0.005,8.0,0.0413,0.0001
+graphsage_rw_undirected_idemb,cosine,10,228,0.813,0.006,17.0,0.0636,0.0003
+graphsage_rw_undirected_idemb,cosine,25,84,0.76,0.02,52.0,0.119,0.0013

@@ -1,0 +1,7 @@
+embedding,geometry,mcs,ms,secs,clusters,noise_frac,largest_share,median_size,cohesion,cohesion_random
+graphsage_rw,cosine,5,5,13.1,874,0.731,0.004,8.0,0.0082,0.0001
+graphsage_rw,cosine,10,5,12.8,367,0.767,0.004,15.0,0.0125,0.0002
+graphsage_rw,cosine,25,5,13.5,114,0.766,0.014,42.5,0.0202,0.0009
+graphsage_rw,euclidean,5,5,11.9,835,0.756,0.001,7.0,0.005,0.0001
+graphsage_rw,euclidean,10,5,12.1,317,0.805,0.003,15.0,0.0026,0.0002
+graphsage_rw,euclidean,25,5,12.3,97,0.826,0.009,40.0,0.004,0.0008
