@@ -1,0 +1,59 @@
+/home/arun_balachandran/microservice-thesis/scripts/build_graph_full.py:41: DtypeWarning: Columns (10: rt) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, dtype=DTYPES, on_bad_lines="skip", engine="c")
+/home/arun_balachandran/microservice-thesis/scripts/build_graph_full.py:41: DtypeWarning: Columns (10: rt) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, dtype=DTYPES, on_bad_lines="skip", engine="c")
+Found 40 files to process
+  [1/40] CallGraph_0.csv: 13,332,356 rows (13,331,267 valid, 1089 malformed, 0 format-invalid, 926150 self-calls excluded, 188643 non-numeric rt, 3649014 sentinel-excluded, 8756103 used in graph)
+  [2/40] CallGraph_1.csv: 12,973,858 rows (12,972,876 valid, 982 malformed, 0 format-invalid, 898774 self-calls excluded, 184761 non-numeric rt, 3603806 sentinel-excluded, 8470296 used in graph)
+  [3/40] CallGraph_10.csv: 12,608,476 rows (12,607,641 valid, 835 malformed, 0 format-invalid, 831062 self-calls excluded, 191118 non-numeric rt, 3494605 sentinel-excluded, 8281974 used in graph)
+  [4/40] CallGraph_11.csv: 12,040,831 rows (12,040,050 valid, 781 malformed, 0 format-invalid, 809323 self-calls excluded, 180414 non-numeric rt, 3433619 sentinel-excluded, 7797108 used in graph)
+  [5/40] CallGraph_12.csv: 12,197,497 rows (12,196,714 valid, 783 malformed, 0 format-invalid, 794624 self-calls excluded, 188051 non-numeric rt, 3441519 sentinel-excluded, 7960571 used in graph)
+  [6/40] CallGraph_13.csv: 12,045,369 rows (12,044,536 valid, 833 malformed, 0 format-invalid, 790857 self-calls excluded, 223276 non-numeric rt, 3442762 sentinel-excluded, 7810917 used in graph)
+  [7/40] CallGraph_14.csv: 12,349,393 rows (12,348,429 valid, 964 malformed, 0 format-invalid, 809788 self-calls excluded, 216674 non-numeric rt, 3475769 sentinel-excluded, 8062872 used in graph)
+  [8/40] CallGraph_15.csv: 13,554,708 rows (13,553,607 valid, 1101 malformed, 0 format-invalid, 904887 self-calls excluded, 275253 non-numeric rt, 3741191 sentinel-excluded, 8907529 used in graph)
+  [9/40] CallGraph_16.csv: 15,279,224 rows (15,277,722 valid, 1502 malformed, 0 format-invalid, 1026054 self-calls excluded, 334957 non-numeric rt, 4060373 sentinel-excluded, 10191295 used in graph)
+  [10/40] CallGraph_17.csv: 16,102,618 rows (16,100,330 valid, 2288 malformed, 0 format-invalid, 1070057 self-calls excluded, 290425 non-numeric rt, 4153257 sentinel-excluded, 10877016 used in graph)
+  [11/40] CallGraph_18.csv: 14,777,934 rows (14,775,936 valid, 1998 malformed, 0 format-invalid, 941552 self-calls excluded, 287826 non-numeric rt, 3884740 sentinel-excluded, 9949644 used in graph)
+  [12/40] CallGraph_19.csv: 11,857,473 rows (11,856,448 valid, 1025 malformed, 0 format-invalid, 750161 self-calls excluded, 204785 non-numeric rt, 3350592 sentinel-excluded, 7755695 used in graph)
+  [13/40] CallGraph_2.csv: 12,880,543 rows (12,879,536 valid, 1007 malformed, 0 format-invalid, 882875 self-calls excluded, 142118 non-numeric rt, 3588879 sentinel-excluded, 8407782 used in graph)
+  [14/40] CallGraph_20.csv: 11,308,627 rows (11,307,987 valid, 640 malformed, 0 format-invalid, 695349 self-calls excluded, 243079 non-numeric rt, 3295816 sentinel-excluded, 7316822 used in graph)
+  [15/40] CallGraph_21.csv: 11,292,976 rows (11,292,326 valid, 650 malformed, 0 format-invalid, 682862 self-calls excluded, 205293 non-numeric rt, 3311607 sentinel-excluded, 7297857 used in graph)
+  [16/40] CallGraph_22.csv: 11,346,612 rows (11,346,460 valid, 152 malformed, 430 format-invalid, 674831 self-calls excluded, 219963 non-numeric rt, 3370341 sentinel-excluded, 7300858 used in graph)
+  [17/40] CallGraph_23.csv: 11,375,080 rows (11,374,514 valid, 566 malformed, 0 format-invalid, 651306 self-calls excluded, 207380 non-numeric rt, 3316074 sentinel-excluded, 7407134 used in graph)
+  [18/40] CallGraph_24.csv: 10,802,575 rows (10,801,903 valid, 672 malformed, 0 format-invalid, 638192 self-calls excluded, 205115 non-numeric rt, 3284727 sentinel-excluded, 6878984 used in graph)
+  [19/40] CallGraph_25.csv: 11,046,743 rows (11,046,113 valid, 630 malformed, 0 format-invalid, 641979 self-calls excluded, 208431 non-numeric rt, 3330623 sentinel-excluded, 7073511 used in graph)
+  [20/40] CallGraph_26.csv: 11,023,139 rows (11,022,568 valid, 571 malformed, 0 format-invalid, 634271 self-calls excluded, 213216 non-numeric rt, 3318854 sentinel-excluded, 7069443 used in graph)
+  [21/40] CallGraph_27.csv: 10,745,672 rows (10,745,098 valid, 574 malformed, 0 format-invalid, 613085 self-calls excluded, 187299 non-numeric rt, 3253903 sentinel-excluded, 6878110 used in graph)
+  [22/40] CallGraph_28.csv: 11,081,356 rows (11,080,781 valid, 575 malformed, 0 format-invalid, 609236 self-calls excluded, 230236 non-numeric rt, 3346581 sentinel-excluded, 7124964 used in graph)
+  [23/40] CallGraph_29.csv: 10,889,147 rows (10,888,586 valid, 561 malformed, 0 format-invalid, 599455 self-calls excluded, 180449 non-numeric rt, 3273721 sentinel-excluded, 7015410 used in graph)
+  [24/40] CallGraph_3.csv: 12,796,067 rows (12,795,064 valid, 1003 malformed, 0 format-invalid, 871874 self-calls excluded, 151036 non-numeric rt, 3562370 sentinel-excluded, 8360820 used in graph)
+  [25/40] CallGraph_30.csv: 10,867,403 rows (10,866,804 valid, 599 malformed, 0 format-invalid, 592124 self-calls excluded, 174171 non-numeric rt, 3242442 sentinel-excluded, 7032238 used in graph)
+  [26/40] CallGraph_31.csv: 11,096,108 rows (11,095,687 valid, 421 malformed, 214 format-invalid, 588478 self-calls excluded, 225153 non-numeric rt, 3326834 sentinel-excluded, 7180161 used in graph)
+  [27/40] CallGraph_32.csv: 11,237,611 rows (11,237,078 valid, 533 malformed, 0 format-invalid, 599891 self-calls excluded, 192986 non-numeric rt, 3344304 sentinel-excluded, 7292883 used in graph)
+  [28/40] CallGraph_33.csv: 11,095,356 rows (11,094,789 valid, 567 malformed, 0 format-invalid, 611711 self-calls excluded, 177424 non-numeric rt, 3333288 sentinel-excluded, 7149790 used in graph)
+  [29/40] CallGraph_34.csv: 11,465,006 rows (11,464,454 valid, 552 malformed, 0 format-invalid, 634562 self-calls excluded, 183679 non-numeric rt, 3412280 sentinel-excluded, 7417612 used in graph)
+  [30/40] CallGraph_35.csv: 12,516,997 rows (12,516,423 valid, 574 malformed, 0 format-invalid, 685390 self-calls excluded, 276281 non-numeric rt, 3676279 sentinel-excluded, 8154754 used in graph)
+  [31/40] CallGraph_36.csv: 13,292,914 rows (13,291,960 valid, 954 malformed, 0 format-invalid, 739383 self-calls excluded, 268181 non-numeric rt, 3809753 sentinel-excluded, 8742824 used in graph)
+  [32/40] CallGraph_37.csv: 14,348,716 rows (14,347,056 valid, 1660 malformed, 0 format-invalid, 782073 self-calls excluded, 317025 non-numeric rt, 3980550 sentinel-excluded, 9584433 used in graph)
+  [33/40] CallGraph_38.csv: 13,575,733 rows (13,574,112 valid, 1621 malformed, 0 format-invalid, 734769 self-calls excluded, 324990 non-numeric rt, 3890711 sentinel-excluded, 8948632 used in graph)
+  [34/40] CallGraph_39.csv: 10,915,324 rows (10,914,399 valid, 925 malformed, 0 format-invalid, 579770 self-calls excluded, 165740 non-numeric rt, 3312561 sentinel-excluded, 7022068 used in graph)
+  [35/40] CallGraph_4.csv: 12,677,224 rows (12,676,301 valid, 923 malformed, 0 format-invalid, 867640 self-calls excluded, 182816 non-numeric rt, 3575905 sentinel-excluded, 8232756 used in graph)
+  [36/40] CallGraph_5.csv: 12,868,077 rows (12,867,215 valid, 862 malformed, 0 format-invalid, 878752 self-calls excluded, 238662 non-numeric rt, 3648861 sentinel-excluded, 8339602 used in graph)
+  [37/40] CallGraph_6.csv: 12,390,627 rows (12,389,733 valid, 894 malformed, 0 format-invalid, 848529 self-calls excluded, 166056 non-numeric rt, 3504081 sentinel-excluded, 8037123 used in graph)
+  [38/40] CallGraph_7.csv: 12,559,934 rows (12,559,070 valid, 864 malformed, 0 format-invalid, 842363 self-calls excluded, 200396 non-numeric rt, 3537647 sentinel-excluded, 8179060 used in graph)
+  [39/40] CallGraph_8.csv: 12,578,449 rows (12,577,629 valid, 820 malformed, 0 format-invalid, 847619 self-calls excluded, 191188 non-numeric rt, 3512748 sentinel-excluded, 8217262 used in graph)
+  [40/40] CallGraph_9.csv: 12,587,892 rows (12,587,126 valid, 766 malformed, 0 format-invalid, 831538 self-calls excluded, 342848 non-numeric rt, 3643566 sentinel-excluded, 8112022 used in graph)
+
+=== Combined Stats ===
+total_rows: 491,781,645
+valid_rows (n_total - n_malformed, successfully parsed): 491,746,328
+malformed_rows (wrong field count, dropped by on_bad_lines): 35,317
+format_invalid_rows (right field count but um/dm garbage after the 12-field truncation bug, dropped by explicit check): 644
+sentinel_excluded_rows (USER/UNKNOWN/UNAVAILABLE): 140,736,553
+self_call_rows (excluded): 30,413,196
+graph_rows (used in edge aggregation): 320,595,935
+bad_rt_rows (non-numeric 'rt', coerced to NaN): 8,787,394
+unique_services: 30,639
+unique_edges: 124,367
+
+Wrote 124,367 edges to combined_edges.csv

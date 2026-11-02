@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-11-01T13:45:42",
+  "node_count": 30639,
+  "note": "EMB-07 hyperparameter sweep ran but did NOT change which files are final \u2014 see EMB-07 for sweep results; graphsage/gat above are the original EMB-03/EMB-04 runs, kept deliberately for 32-dim comparability across all four embedding sources.",
+  "embeddings": {
+    "graphsage": {
+      "path": "data/processed/graphsage_embeddings.pt",
+      "status": "final",
+      "architecture": "GraphSAGE (2-layer SAGEConv, GAE edge-reconstruction)",
+      "hidden_dim": 64,
+      "out_dim": 32,
+      "lr": 0.01,
+      "epochs": 200,
+      "val_auc": 0.858,
+      "val_ap": 0.89,
+      "produced_by": "scripts/train_graphsage.py",
+      "artefact_id": "EMB-03",
+      "shape": [
+        30639,
+        32
+      ],
+      "sha256": "5e37f1e3bb40bc9cf581a614c2ca41dc4251521114d4a553f19b4663fb8bb2e8",
+      "bytes": 3923460,
+      "seed": 42
+    },
+    "gat": {
+      "path": "data/processed/gat_embeddings.pt",
+      "status": "final",
+      "architecture": "GAT (2-layer, 4 heads->hidden=64, 1 head->out=32, GAE)",
+      "hidden_dim": 64,
+      "out_dim": 32,
+      "lr": 0.01,
+      "epochs": 400,
+      "val_auc": 0.8345,
+      "val_ap": 0.853,
+      "produced_by": "scripts/train_gat.py",
+      "artefact_id": "EMB-04",
+      "shape": [
+        30639,
+        32
+      ],
+      "sha256": "e8a6c51354bd80b12839d6225f1c6e5c93b69552be464c473f9c9d68cf4a93b5",
+      "bytes": 3923418,
+      "seed": 42
+    },
+    "node2vec": {
+      "path": "data/processed/node2vec_embeddings.pt",
+      "status": "final",
+      "architecture": "node2vec (structure-only ablation)",
+      "embedding_dim": 32,
+      "walk_length": 20,
+      "context_size": 10,
+      "walks_per_node": 10,
+      "p": 1.0,
+      "q": 1.0,
+      "epochs": 100,
+      "produced_by": "notebook cell (EMB-05)",
+      "artefact_id": "EMB-05",
+      "shape": [
+        30639,
+        32
+      ],
+      "sha256": "40f4facab79e4a046dedb41b3a3a87c1afaac9d8ee0b6f9fcf844a8a4f09c8ef",
+      "bytes": 3923453,
+      "seed": 42
+    },
+    "raw_features": {
+      "path": "data/processed/raw_features_embeddings.pt",
+      "status": "final",
+      "architecture": "raw EMB-02 feature table, no training (ablation baseline)",
+      "dim": 18,
+      "produced_by": "notebook cell (EMB-06)",
+      "artefact_id": "EMB-06",
+      "shape": [
+        30639,
+        18
+      ],
+      "sha256": "d23740fc600a8c76d17731dd31c1660197aa448b85b1d1e9761498f3995cef5e",
+      "bytes": 2207769,
+      "seed": null
+    }
+  }
+}

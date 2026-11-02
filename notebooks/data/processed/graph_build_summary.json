@@ -1,0 +1,14 @@
+{
+  "total_rows": 491781645,
+  "valid_rows": 491746328,
+  "malformed_rows": 35317,
+  "format_invalid_rows": 644,
+  "sentinel_excluded_rows": 140736553,
+  "self_loop_excluded_rows": 30413196,
+  "graph_rows": 320595935,
+  "bad_rt_rows": 8787394,
+  "unique_services": 30639,
+  "unique_edges": 124367,
+  "funnel_reconciles": true,
+  "notes": "Corrected run (GRAPH-03b, 2026-10-29): fixed rpctype dominant-type merge call_count inflation and a residual 12-field-truncation phantom-node bug beyond GRAPH-02c's original fix. Supersedes the initial GRAPH-03 run (124,388 edges / 30,661 services)."
+}

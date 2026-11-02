@@ -1,0 +1,53 @@
+/home/arun_balachandran/microservice-thesis/scripts/build_self_loop_stats.py:35: DtypeWarning: Columns (10: rt) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, dtype=DTYPES, on_bad_lines="skip", engine="c")
+/home/arun_balachandran/microservice-thesis/scripts/build_self_loop_stats.py:35: DtypeWarning: Columns (10: rt) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, dtype=DTYPES, on_bad_lines="skip", engine="c")
+Found 40 files to process
+  [1/40] CallGraph_0.csv: 926,150 self-loop rows
+  [2/40] CallGraph_1.csv: 898,774 self-loop rows
+  [3/40] CallGraph_10.csv: 831,062 self-loop rows
+  [4/40] CallGraph_11.csv: 809,323 self-loop rows
+  [5/40] CallGraph_12.csv: 794,624 self-loop rows
+  [6/40] CallGraph_13.csv: 790,857 self-loop rows
+  [7/40] CallGraph_14.csv: 809,788 self-loop rows
+  [8/40] CallGraph_15.csv: 904,887 self-loop rows
+  [9/40] CallGraph_16.csv: 1,026,054 self-loop rows
+  [10/40] CallGraph_17.csv: 1,070,057 self-loop rows
+  [11/40] CallGraph_18.csv: 941,552 self-loop rows
+  [12/40] CallGraph_19.csv: 750,161 self-loop rows
+  [13/40] CallGraph_2.csv: 882,875 self-loop rows
+  [14/40] CallGraph_20.csv: 695,349 self-loop rows
+  [15/40] CallGraph_21.csv: 682,862 self-loop rows
+  [16/40] CallGraph_22.csv: 674,831 self-loop rows
+  [17/40] CallGraph_23.csv: 651,306 self-loop rows
+  [18/40] CallGraph_24.csv: 638,192 self-loop rows
+  [19/40] CallGraph_25.csv: 641,979 self-loop rows
+  [20/40] CallGraph_26.csv: 634,271 self-loop rows
+  [21/40] CallGraph_27.csv: 613,085 self-loop rows
+  [22/40] CallGraph_28.csv: 609,236 self-loop rows
+  [23/40] CallGraph_29.csv: 599,455 self-loop rows
+  [24/40] CallGraph_3.csv: 871,874 self-loop rows
+  [25/40] CallGraph_30.csv: 592,124 self-loop rows
+  [26/40] CallGraph_31.csv: 588,478 self-loop rows
+  [27/40] CallGraph_32.csv: 599,891 self-loop rows
+  [28/40] CallGraph_33.csv: 611,711 self-loop rows
+  [29/40] CallGraph_34.csv: 634,562 self-loop rows
+  [30/40] CallGraph_35.csv: 685,390 self-loop rows
+  [31/40] CallGraph_36.csv: 739,383 self-loop rows
+  [32/40] CallGraph_37.csv: 782,073 self-loop rows
+  [33/40] CallGraph_38.csv: 734,769 self-loop rows
+  [34/40] CallGraph_39.csv: 579,770 self-loop rows
+  [35/40] CallGraph_4.csv: 867,640 self-loop rows
+  [36/40] CallGraph_5.csv: 878,752 self-loop rows
+  [37/40] CallGraph_6.csv: 848,529 self-loop rows
+  [38/40] CallGraph_7.csv: 842,363 self-loop rows
+  [39/40] CallGraph_8.csv: 847,619 self-loop rows
+  [40/40] CallGraph_9.csv: 831,538 self-loop rows
+
+=== Combined Self-Loop Stats ===
+total_self_loop_rows: 30,413,196
+  (cross-check: should equal GRAPH-03's self_call_rows = 30,413,196 exactly — same filter logic, independent script)
+services_with_self_calls: 3,846
+max self_call_count: 5,630,525
+
+Wrote 3,846 rows to self_loop_stats.csv

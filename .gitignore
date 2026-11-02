@@ -1,0 +1,14 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw data and regenerable/heavy artefacts
+data/raw/
+cache/
+models/
+
+# OS / editor
+.DS_Store
+.vscode/
