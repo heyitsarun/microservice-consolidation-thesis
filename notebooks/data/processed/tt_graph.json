@@ -1,0 +1,511 @@
+{
+ "description": "TrainTicket service call graph (caller -> callee), static analysis of the fine-grained images",
+ "nodes": [
+  "ts-admin-basic-info-service",
+  "ts-admin-order-service",
+  "ts-admin-route-service",
+  "ts-admin-travel-service",
+  "ts-admin-user-service",
+  "ts-assurance-service",
+  "ts-basic-service",
+  "ts-cancel-service",
+  "ts-config-service",
+  "ts-consign-price-service",
+  "ts-consign-service",
+  "ts-contacts-service",
+  "ts-execute-service",
+  "ts-food-delivery-service",
+  "ts-food-service",
+  "ts-inside-payment-service",
+  "ts-notification-service",
+  "ts-order-other-service",
+  "ts-order-service",
+  "ts-payment-service",
+  "ts-preserve-other-service",
+  "ts-preserve-service",
+  "ts-price-service",
+  "ts-rebook-service",
+  "ts-route-plan-service",
+  "ts-route-service",
+  "ts-seat-service",
+  "ts-security-service",
+  "ts-station-food-service",
+  "ts-station-service",
+  "ts-train-food-service",
+  "ts-train-service",
+  "ts-travel-plan-service",
+  "ts-travel-service",
+  "ts-travel2-service",
+  "ts-user-service",
+  "ts-wait-order-service"
+ ],
+ "edges_caller_to_callee": [
+  [
+   "ts-admin-basic-info-service",
+   "ts-contacts-service"
+  ],
+  [
+   "ts-admin-basic-info-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-admin-order-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-admin-order-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-admin-route-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-admin-route-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-admin-travel-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-admin-travel-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-admin-travel-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-admin-travel-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-admin-travel-service",
+   "ts-travel2-service"
+  ],
+  [
+   "ts-admin-user-service",
+   "ts-user-service"
+  ],
+  [
+   "ts-basic-service",
+   "ts-price-service"
+  ],
+  [
+   "ts-basic-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-basic-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-basic-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-cancel-service",
+   "ts-inside-payment-service"
+  ],
+  [
+   "ts-cancel-service",
+   "ts-notification-service"
+  ],
+  [
+   "ts-cancel-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-cancel-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-cancel-service",
+   "ts-user-service"
+  ],
+  [
+   "ts-consign-service",
+   "ts-consign-price-service"
+  ],
+  [
+   "ts-execute-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-execute-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-food-delivery-service",
+   "ts-station-food-service"
+  ],
+  [
+   "ts-food-service",
+   "ts-station-food-service"
+  ],
+  [
+   "ts-food-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-food-service",
+   "ts-train-food-service"
+  ],
+  [
+   "ts-food-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-inside-payment-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-inside-payment-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-inside-payment-service",
+   "ts-payment-service"
+  ],
+  [
+   "ts-order-other-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-order-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-assurance-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-basic-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-consign-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-contacts-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-food-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-security-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-travel2-service"
+  ],
+  [
+   "ts-preserve-other-service",
+   "ts-user-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-assurance-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-basic-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-consign-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-contacts-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-food-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-security-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-station-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-preserve-service",
+   "ts-user-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-inside-payment-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-rebook-service",
+   "ts-travel2-service"
+  ],
+  [
+   "ts-route-plan-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-route-plan-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-route-plan-service",
+   "ts-travel2-service"
+  ],
+  [
+   "ts-seat-service",
+   "ts-config-service"
+  ],
+  [
+   "ts-seat-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-seat-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-security-service",
+   "ts-order-other-service"
+  ],
+  [
+   "ts-security-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-travel-plan-service",
+   "ts-route-plan-service"
+  ],
+  [
+   "ts-travel-plan-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-travel-plan-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-travel-plan-service",
+   "ts-travel-service"
+  ],
+  [
+   "ts-travel-plan-service",
+   "ts-travel2-service"
+  ],
+  [
+   "ts-travel-service",
+   "ts-basic-service"
+  ],
+  [
+   "ts-travel-service",
+   "ts-order-service"
+  ],
+  [
+   "ts-travel-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-travel-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-travel-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-travel2-service",
+   "ts-basic-service"
+  ],
+  [
+   "ts-travel2-service",
+   "ts-route-service"
+  ],
+  [
+   "ts-travel2-service",
+   "ts-seat-service"
+  ],
+  [
+   "ts-travel2-service",
+   "ts-train-service"
+  ],
+  [
+   "ts-wait-order-service",
+   "ts-preserve-service"
+  ]
+ ],
+ "dropped_edges": [
+  [
+   "ts-admin-basic-info-service-02",
+   "ts-admin-basic-info-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-admin-basic-info-service-02",
+   "ts-station-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-admin-basic-info-service-02",
+   "ts-train-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-admin-basic-info-service-03",
+   "ts-admin-basic-info-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-admin-basic-info-service-03",
+   "ts-config-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-admin-basic-info-service-03",
+   "ts-price-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-config-service",
+   "ts-discovery-service",
+   "to discovery (infrastructure, no controllers)"
+  ],
+  [
+   "ts-execute-service",
+   "ts-discovery-service",
+   "to discovery (infrastructure, no controllers)"
+  ],
+  [
+   "ts-order-other-service-02",
+   "ts-order-other-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-order-other-service-02",
+   "ts-station-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-order-service-02",
+   "ts-order-service",
+   "involves a -02/-03 service (exists only in the fine variant)"
+  ],
+  [
+   "ts-travel-service",
+   "ts-discovery-service",
+   "to discovery (infrastructure, no controllers)"
+  ],
+  [
+   "ts-travel2-service",
+   "ts-discovery-service",
+   "to discovery (infrastructure, no controllers)"
+  ],
+  [
+   "ts-user-service",
+   "ts-auth-service",
+   "to ts-auth-service (not part of the benchmark variants)"
+  ]
+ ],
+ "method": "string constants 'ts-xxx-service[:port][/path]' in BOOT-INF/classes class, yml and properties files of each fine-variant image; edge A->B if A's code contains B's hostname; self-loops removed; nodes = the 37 services that have a controller in the merged jars",
+ "limits": "static strings only (dynamic URL construction is missed); image digests were not recorded, only repo:tag",
+ "source_images": {
+  "ts-discovery-service": "yimingzha0/ts-discovery-service:0.2.3",
+  "ts-payment-service": "yimingzha0/ts-payment-service:0.2.3",
+  "ts-notification-service": "yimingzha0/ts-notification-service:0.2.3",
+  "ts-inside-payment-service": "yimingzha0/ts-inside-payment-service:0.2.3",
+  "ts-cancel-service": "yimingzha0/ts-cancel-service:0.2.3",
+  "ts-security-service": "yimingzha0/ts-security-service:0.2.3",
+  "ts-travel-plan-service": "yimingzha0/ts-travel-plan-service:0.2.3",
+  "ts-route-plan-service": "yimingzha0/ts-route-plan-service:0.2.3",
+  "ts-rebook-service": "yimingzha0/ts-rebook-service:0.2.3",
+  "ts-food-service": "yimingzha0/ts-food-service:0.2.3",
+  "ts-config-service": "yimingzha0/ts-config-service:0.2.3",
+  "ts-preserve-other-service": "yimingzha0/ts-preserve-other-service:0.2.3",
+  "ts-wait-order-service": "yimingzha0/ts-wait-order-service:0.2.3",
+  "ts-station-food-service": "yimingzha0/ts-station-food-service:0.2.3",
+  "ts-preserve-service": "yimingzha0/ts-preserve-service:0.2.3",
+  "ts-food-delivery-service": "yimingzha0/ts-food-delivery-service:0.2.3",
+  "ts-execute-service": "yimingzha0/ts-execute-service:0.2.3",
+  "ts-travel-service": "yimingzha0/ts-travel-service:0.2.3",
+  "ts-travel2-service": "yimingzha0/ts-travel2-service:0.2.3",
+  "ts-order-service": "yimingzha0/ts-order-service:0.2.3",
+  "ts-order-other-service": "yimingzha0/ts-order-other-service:0.2.3",
+  "ts-order-service-02": "yimingzha0/ts-order-service-02:0.2.3",
+  "ts-order-other-service-02": "yimingzha0/ts-order-other-service-02:0.2.3",
+  "ts-train-service": "yimingzha0/ts-train-service:0.2.3",
+  "ts-route-service": "yimingzha0/ts-route-service:0.2.3",
+  "ts-basic-service": "yimingzha0/ts-basic-service:0.2.3",
+  "ts-seat-service": "yimingzha0/ts-seat-service:0.2.3",
+  "ts-station-service": "yimingzha0/ts-station-service:0.2.3",
+  "ts-contacts-service": "yimingzha0/ts-contacts-service:0.2.3",
+  "ts-admin-basic-info-service": "yimingzha0/ts-admin-basic-info-service:0.2.3",
+  "ts-admin-basic-info-service-02": "yimingzha0/ts-admin-basic-info-service-02:0.2.3",
+  "ts-admin-basic-info-service-03": "yimingzha0/ts-admin-basic-info-service-03:0.2.3",
+  "ts-price-service": "yimingzha0/ts-price-service:0.2.3",
+  "ts-train-food-service": "yimingzha0/ts-train-food-service:0.2.3",
+  "ts-admin-order-service": "yimingzha0/ts-admin-order-service:0.2.3",
+  "ts-admin-user-service": "yimingzha0/ts-admin-user-service:0.2.3",
+  "ts-assurance-service": "yimingzha0/ts-assurance-service:0.2.3",
+  "ts-user-service": "yimingzha0/ts-user-service:0.2.3",
+  "ts-admin-route-service": "yimingzha0/ts-admin-route-service:0.2.3",
+  "ts-admin-travel-service": "yimingzha0/ts-admin-travel-service:0.2.3",
+  "ts-consign-service": "yimingzha0/ts-consign-service:0.2.3",
+  "ts-consign-price-service": "yimingzha0/ts-consign-price-service:0.2.3"
+ },
+ "created": "2026-11-03"
+}

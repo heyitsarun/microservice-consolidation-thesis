@@ -1,0 +1,5 @@
+rule,candidate_edges,skipped_by_cap,groups,coverage,mean_size,median_size,largest_share,cohesion,cohesion_random
+rule_A_tau0.5,2896,0,2552,0.177,2.13,2.0,0.0,0.2812,0.0
+rule_A_tau0.7,1307,0,1240,0.083,2.05,2.0,0.0,0.3328,0.0
+rule_A_tau0.9,874,0,841,0.056,2.04,2.0,0.0,0.4166,0.0
+rule_B_exclusive,12304,819,4748,0.529,3.41,2.0,0.001,0.2232,0.0
