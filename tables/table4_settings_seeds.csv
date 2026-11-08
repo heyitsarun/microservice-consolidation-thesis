@@ -1,0 +1,161 @@
+block,component,setting,value,source
+A embeddings,graphsage,architecture,"GraphSAGE (2-layer SAGEConv, GAE edge-reconstruction)",embeddings_manifest.json
+A embeddings,graphsage,hidden_dim,64,embeddings_manifest.json
+A embeddings,graphsage,out_dim,32,embeddings_manifest.json
+A embeddings,graphsage,lr,0.01,embeddings_manifest.json
+A embeddings,graphsage,epochs,200,embeddings_manifest.json
+A embeddings,graphsage,seed,42,embeddings_manifest.json
+A embeddings,graphsage,val_auc,0.858,embeddings_manifest.json
+A embeddings,graphsage,status,final,embeddings_manifest.json
+A embeddings,graphsage,artefact_id,EMB-03,embeddings_manifest.json
+A embeddings,gat,architecture,"GAT (2-layer, 4 heads->hidden=64, 1 head->out=32, GAE)",embeddings_manifest.json
+A embeddings,gat,hidden_dim,64,embeddings_manifest.json
+A embeddings,gat,out_dim,32,embeddings_manifest.json
+A embeddings,gat,lr,0.01,embeddings_manifest.json
+A embeddings,gat,epochs,400,embeddings_manifest.json
+A embeddings,gat,seed,42,embeddings_manifest.json
+A embeddings,gat,val_auc,0.8345,embeddings_manifest.json
+A embeddings,gat,status,final,embeddings_manifest.json
+A embeddings,gat,artefact_id,EMB-04,embeddings_manifest.json
+A embeddings,node2vec,architecture,node2vec (structure-only ablation),embeddings_manifest.json
+A embeddings,node2vec,epochs,100,embeddings_manifest.json
+A embeddings,node2vec,seed,42,embeddings_manifest.json
+A embeddings,node2vec,status,final,embeddings_manifest.json
+A embeddings,node2vec,artefact_id,EMB-05,embeddings_manifest.json
+A embeddings,raw_features,architecture,"raw EMB-02 feature table, no training (ablation baseline)",embeddings_manifest.json
+A embeddings,raw_features,status,final,embeddings_manifest.json
+A embeddings,raw_features,artefact_id,EMB-06,embeddings_manifest.json
+A embeddings,graphsage_rw,architecture,"GraphSAGE encoder, random-walk co-occurrence loss, directed message passing",embeddings_manifest.json
+A embeddings,graphsage_rw,hidden_dim,64,embeddings_manifest.json
+A embeddings,graphsage_rw,out_dim,32,embeddings_manifest.json
+A embeddings,graphsage_rw,lr,0.01,embeddings_manifest.json
+A embeddings,graphsage_rw,epochs,100,embeddings_manifest.json
+A embeddings,graphsage_rw,seed,42,embeddings_manifest.json
+A embeddings,graphsage_rw,val_auc,0.8880589881046539,embeddings_manifest.json
+A embeddings,graphsage_rw,status,ablation,embeddings_manifest.json
+A embeddings,graphsage_rw,artefact_id,EMB-09a,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,architecture,"GraphSAGE encoder, random-walk loss, undirected message passing",embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,hidden_dim,64,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,out_dim,32,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,lr,0.01,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,epochs,100,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,seed,42,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,val_auc,0.890366447197105,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,status,ablation,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected,artefact_id,EMB-09b,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,architecture,"GraphSAGE encoder, random-walk loss, degree-only input features (diagnostic)",embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,hidden_dim,64,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,out_dim,32,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,lr,0.01,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,epochs,100,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,seed,42,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,val_auc,0.8579330611456938,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,status,ablation,embeddings_manifest.json
+A embeddings,graphsage_rw_degfeat,artefact_id,EMB-09c,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,architecture,"GraphSAGE encoder, random-walk loss, undirected message passing + learnable per-node ID embedding",embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,hidden_dim,64,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,out_dim,32,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,lr,0.01,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,epochs,100,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,seed,42,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,val_auc,0.9158864825668762,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,status,final,embeddings_manifest.json
+A embeddings,graphsage_rw_undirected_idemb,artefact_id,EMB-09d,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,architecture,"GAT encoder (4 heads concat->64, 1 head->32, ELU), random-walk loss, undirected message passing + learnable per-node ID embedding",embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,hidden_dim,64,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,out_dim,32,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,lr,0.01,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,epochs,100,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,seed,42,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,val_auc,0.9275017973012496,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,status,final,embeddings_manifest.json
+A embeddings,gat_rw_undirected_idemb,artefact_id,EMB-10,embeddings_manifest.json
+A embeddings,train_node2vec.py constants,EMBEDDING_DIM,32,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,WALK_LENGTH,20,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,CONTEXT_SIZE,10,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,WALKS_PER_NODE,10,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,NUM_NEGATIVE_SAMPLES,1,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,P,1.0,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,Q,1.0,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,EPOCHS,100,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,LR,0.01,scripts/train_node2vec.py
+A embeddings,train_node2vec.py constants,BATCH_SIZE,128,scripts/train_node2vec.py
+A embeddings,train_graphsage_rw.py constants,LR,0.01,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,EPOCHS,100,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,BATCH_SIZE,1024,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,WALK_LENGTH,20,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,CONTEXT_SIZE,10,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,WALKS_PER_NODE,10,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,NUM_NEGATIVE_SAMPLES,1,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,P,1.0,scripts/train_graphsage_rw.py
+A embeddings,train_graphsage_rw.py constants,Q,1.0,scripts/train_graphsage_rw.py
+A embeddings,train_gat_rw.py constants,EPOCHS,"int(sys.argv[sys.argv.index(""--epochs"") + 1]) if ""--epochs"" in sys.argv else 100",scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,LR,0.01,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,BATCH_SIZE,1024,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,WALK_LENGTH,20,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,CONTEXT_SIZE,10,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,WALKS_PER_NODE,10,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,NUM_NEGATIVE_SAMPLES,1,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,P,1.0,scripts/train_gat_rw.py
+A embeddings,train_gat_rw.py constants,Q,1.0,scripts/train_gat_rw.py
+B clustering and evaluation,HDBSCAN,implementation,"sklearn HDBSCAN, leaf selection, cosine via L2-normalised Euclidean",tracker entries verified in this session
+B clustering and evaluation,HDBSCAN,min_samples,5 primary (sweep 5/10/20),tracker entries verified in this session
+B clustering and evaluation,HDBSCAN,min_cluster_size,5/10/25 (3 and 15 in seed-cap runs); intrinsic metrics at 10,tracker entries verified in this session
+B clustering and evaluation,DBSCAN,eps,25th percentile of each embedding's own k-distance (sweep percentiles 10-99),tracker entries verified in this session
+B clustering and evaluation,DBSCAN,min_samples,10 primary (sweep 5/10/32),tracker entries verified in this session
+B clustering and evaluation,K-Means,settings,"n_init 5, random_state 42",tracker entries verified in this session
+B clustering and evaluation,K-Means,K,matched to HDBSCAN counts; sweep 50-800; extension 2000/4000/8000/12000/16000,tracker entries verified in this session
+B clustering and evaluation,Louvain,implementation,"networkx louvain_communities, undirected merge (120,626 pairs), weight log1p(call count)",tracker entries verified in this session
+B clustering and evaluation,Louvain,gamma grid,"41 values, 2 to 500",tracker entries verified in this session
+B clustering and evaluation,Louvain,seeds,"42, 43, 44, 45, 46",tracker entries verified in this session
+B clustering and evaluation,Rule A,tau grid,"0.1, 0.2, 0.3, 0.4, 0.5, 0.7, 0.8, 0.9, 0.95; greedy union-find",tracker entries verified in this session
+B clustering and evaluation,Evaluation,population,"giant component, 30,091 services",tracker entries verified in this session
+B clustering and evaluation,Evaluation,metric / cost,app-level call volume internalised share / services removed,tracker entries verified in this session
+B clustering and evaluation,Evaluation,size cap,"25 primary; 10, 50, 100 sensitivity",tracker entries verified in this session
+B clustering and evaluation,Evaluation,edge bootstrap,"1,000 resamples, seed 0, 95% percentile interval (edge noise only)",tracker entries verified in this session
+B clustering and evaluation,Evaluation,scaling subsets,"node subsets 5k/10k/20k/30k, seed 21",tracker entries verified in this session
+C environment,hardware,GPU / CPU,"RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads",eval04_stage_times.csv
+C environment,python,version,3.14.4,sys.version
+C environment,torch,version,2.11.0+cu128,importlib.metadata
+C environment,torch_geometric,version,2.8.1,importlib.metadata
+C environment,pyg-lib,version,0.9.0+pt211cu128,importlib.metadata
+C environment,scikit-learn,version,1.9.1,importlib.metadata
+C environment,networkx,version,3.7,importlib.metadata
+C environment,numpy,version,2.5.4,importlib.metadata
+C environment,pandas,version,3.0.6,importlib.metadata
+C environment,scipy,version,1.18.1,importlib.metadata
+C environment,matplotlib,version,3.11.2,importlib.metadata
+D random generators,04 cell 4,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 6,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 7,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 8,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 10,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 11,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 13,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 14,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 15,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 17,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 26,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 26,random_state,42,04_clustering.ipynb
+D random generators,04 cell 28,random_state,42,04_clustering.ipynb
+D random generators,04 cell 33,random_state,42,04_clustering.ipynb
+D random generators,04 cell 41,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 44,default_rng,42,04_clustering.ipynb
+D random generators,04 cell 46,default_rng,42,04_clustering.ipynb
+D random generators,05 cell 2,default_rng,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 4,default_rng,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 14,random_state,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 15,random_state,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 23,default_rng,0,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 26,default_rng,1,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 27,default_rng,7,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 30,default_rng,11,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 33,default_rng,5,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 35,random_state,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 37,default_rng,21,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 37,random_state,42,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 52,default_rng,31,05_Evaluation & Analysis.ipynb
+D random generators,05 cell 60,default_rng,0,05_Evaluation & Analysis.ipynb
+D random generators,06 cell 3,default_rng,3,06_trainticket.ipynb
+D random generators,06 cell 6,random_state,42,06_trainticket.ipynb
+D random generators,06 cell 7,default_rng,9,06_trainticket.ipynb

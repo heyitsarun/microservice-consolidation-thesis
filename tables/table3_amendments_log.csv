@@ -1,0 +1,13 @@
+id,amendment,reason,effect
+1,Size cap 25 introduced (10/50/100 sensitivity),Uncapped volume rewards giant clusters,Headline metric is capped; caps reported separately
+2,App-level volume as headline (all-edges second),Leaf data-store edges hold about 75% of volume,Headline excludes data-store edges
+3,DBSCAN grid extended to percentiles 10 and 25,Percentiles 50-99 chained into a giant cluster,"DBSCAN set fixed by rule (p25, min_samples 10), not by cohesion"
+4,Rule A tau 0.8/0.95 and 0.2/0.1 added,To cover budgets Louvain and embeddings reach,"Rule A curve spans 909 to 7,885+ removals"
+5,Louvain and K-Means grids extended,To overlap removal budgets,More budget range compared
+6,Louvain gamma grid extended from 15 to 41 values (8 Nov),A coarse grid inflated the embeddings' small-budget results,Cap-25 advantage disappeared; Claim 2 narrowed to cap-50/100 node2vec; Figures 1-2 regenerated
+7,Louvain compared as seed-averaged curve (best within budget),Single seeds are noisy (0.006-0.057 at one budget),Per-seed ranges reported in Table 1
+8,"Table 1 budget <=1,750 added (marked with a dagger)",Taken from the Figure 2 window after seeing it,Flagged post hoc in the caption
+9,Embedding recipe: random-walk objective + undirected + node-ID embedding,GAE objective gave 30-58x lower cohesion than node2vec,Frozen embedding set (EMB-09/10); sweep (EMB-07) not adopted
+10,"HDBSCAN leaf selection, min_samples 5",EOM collapsed node2vec into one cluster (99.5% of nodes),Leaf used throughout
+11,SM/IFN/NED adapted to partial partitions,Original definitions assume full partitions,Adaptations declared before computing; equivalence with Chy/Mathai not verified
+12,"TrainTicket: node2vec trained until converged (220-280 epochs), cap 5 from reconstructed ground truth, HDBSCAN min_samples 2, edge sample size corrected",100 epochs gave 5-10% change; 37 nodes,TrainTicket is low-power and reported as secondary

@@ -1,0 +1,9 @@
+stage,median_s,min_s,max_s,note,hardware
+hdbscan_leaf_mcs10,11.83,11.25,12.05,"median of 3, full 30,639 nodes","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+dbscan_p25_ms10 (incl. k-distance),0.33,0.33,0.39,"median of 3, full 30,639 nodes","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+kmeans_K2000,16.85,16.81,17.31,"median of 3, full 30,639 nodes","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+louvain_g30,1.57,1.53,1.74,"median of 3, full 30,639 nodes","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+rule_A_tau0.5,0.01,0.01,0.02,"median of 3, full 30,639 nodes","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+node2vec_training_100_epochs,97.1,,,"wall-clock, seed 99, 1 run; user 89.1 s","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+gat_rw_training_100_epochs,104.0,,,"wall-clock, seed 99, 1 run; user CPU 951 s on 24 threads","RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"
+rule_A_grouping_only,0.01,,,precomputed shares; setup not timed,"RTX 5070 Ti Laptop 12GB; Intel Core Ultra 9 275HX, 24 threads"

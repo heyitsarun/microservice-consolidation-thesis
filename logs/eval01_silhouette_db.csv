@@ -1,0 +1,8 @@
+method,setting,clustered,clusters,silhouette,silhouette_null,davies_bouldin,db_null
+gat_rw,frozen_mcs10,3075,204,0.5007,-0.1277,0.803,7.997
+gat_rw,42_mcs10,3401,221,0.479,-0.1188,0.837,8.102
+gat_rw,43_mcs10,3273,211,0.4925,-0.1203,0.79,8.13
+gat_rw,44_mcs10,2949,201,0.5132,-0.1218,0.776,7.917
+node2vec,42_mcs10,2049,98,0.43,-0.1615,1.012,8.437
+node2vec,43_mcs10,1977,99,0.4703,-0.1531,0.981,8.556
+node2vec,44_mcs10,1651,107,0.3954,-0.1012,1.003,7.963
