@@ -31,6 +31,7 @@ Usage (WSL terminal, not the Jupyter kernel):
     python3 scripts/train_node2vec.py
 """
 import os
+import sys
 import csv
 import torch
 from torch_geometric.nn import Node2Vec
@@ -52,7 +53,15 @@ EPOCHS = 100
 LR = 0.01
 BATCH_SIZE = 128
 CHECKPOINT_EVERY = 10
-SEED = 42
+SEEDED_RUN = "--seed" in sys.argv          # no flag = original frozen behaviour (SEED 42)
+SEED = int(sys.argv[sys.argv.index("--seed") + 1]) if SEEDED_RUN else 42
+SUFFIX = f"_seed{SEED}" if SEEDED_RUN else ""
+if SEEDED_RUN:                              # never touch the frozen files
+    MODEL_DIR = "models/seeds"
+    LOG_DIR = "logs/seeds"
+    EMBED_OUT = f"/home/arun_balachandran/microservice-thesis/notebooks/data/processed/seeds/node2vec{SUFFIX}_embeddings.pt"
+    os.makedirs(os.path.dirname(EMBED_OUT), exist_ok=True)
+    assert "seeds" in EMBED_OUT and "seeds" in MODEL_DIR and "seeds" in LOG_DIR
 
 
 def main():
@@ -85,7 +94,7 @@ def main():
     loader = model.loader(batch_size=BATCH_SIZE, shuffle=True, num_workers=0)
     optimizer = torch.optim.SparseAdam(list(model.parameters()), lr=LR)
 
-    log_path = os.path.join(LOG_DIR, "node2vec_training_log.csv")
+    log_path = os.path.join(LOG_DIR, f"node2vec{SUFFIX}_training_log.csv")
 
     with open(log_path, "w", newline="") as f:
         writer = csv.writer(f)
@@ -107,7 +116,7 @@ def main():
 
             if epoch % CHECKPOINT_EVERY == 0 or epoch == EPOCHS:
                 print(f"Epoch {epoch:04d} | avg_loss {avg_loss:.4f}")
-                torch.save(model.state_dict(), os.path.join(MODEL_DIR, "node2vec_final.pt"))
+                torch.save(model.state_dict(), os.path.join(MODEL_DIR, f"node2vec{SUFFIX}_final.pt"))
 
     model.eval()
     with torch.no_grad():

@@ -12,3 +12,9 @@ models/
 # OS / editor
 .DS_Store
 .vscode/
+
+# Scratch and superseded outputs
+tmp/
+# Superseded by the _v2 tables (finer Louvain grid, 41 gamma values)
+logs/eval02_cap_sensitivity.csv
+logs/eval02_seed_caps.csv

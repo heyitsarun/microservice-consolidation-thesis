@@ -64,7 +64,15 @@ P = 1.0
 Q = 1.0
 VAL_RATIO = 0.05           # same split settings as EMB-03/04
 TEST_RATIO = 0.10
-SEED = 42
+SEEDED_RUN = "--seed" in sys.argv          # no flag = original frozen behaviour (SEED 42)
+SEED = int(sys.argv[sys.argv.index("--seed") + 1]) if SEEDED_RUN else 42
+if SEEDED_RUN:                              # never touch the frozen files
+    TAG = f"{TAG}_seed{SEED}"
+    MODEL_DIR = "models/seeds"
+    LOG_DIR = "logs/seeds"
+    EMBED_OUT = f"/home/arun_balachandran/microservice-thesis/notebooks/data/processed/seeds/{TAG}_embeddings.pt"
+    os.makedirs(os.path.dirname(EMBED_OUT), exist_ok=True)
+    assert "seeds" in EMBED_OUT and "seeds" in MODEL_DIR and "seeds" in LOG_DIR
 EPS = 1e-15
 
 
